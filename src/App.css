@@ -1,0 +1,141 @@
+.navbar {
+    background-image: url(/public/image/Rectangle\ 30.png);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    display: flex;
+    position: relative;
+    top: 0;
+}
+
+.navbar2 {
+    margin-left: 70%;
+    display: flex;
+    gap: 30px;
+    color: white;
+    position: relative;
+    top: 10px;
+}
+
+.bronStolika {
+    width: 120px;
+    height: 30px;
+    padding: 3px 0px 10px 0px;
+    background-color: #B59571;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.vkorzinu {
+    width: 90px;
+    height: 35px;
+    padding: 3px 0px 5px 0px;
+    background-color: #B59571;
+    color: white;
+    border-radius: 4px;
+    margin-left: 100px;
+    text-align: center;
+}
+
+
+.menuh2 {
+    position: absolute;
+    left: 25%;
+    width: 40%;
+    color: white;
+    font-size: 35px;
+    top: 60%;
+    text-align: start;
+
+}
+
+.texts {
+    position: absolute;
+    top: 20px;
+    z-index: 5;
+    left: 70%;
+    gap: 30px;
+    display: flex;
+}
+
+.layoutdis {
+    display: none;
+}
+
+.sankpeterburg {
+    background-color: #5B5B5B;
+    width: 300px;
+    height: 40vh;
+    padding: 20px 20px 20px 20px;
+    color: white;
+    position: relative;
+    top: -300px;
+}
+
+.bronstolika {
+    width: 120px;
+    height: 35px;
+    padding: 3px 0px 5px 0px;
+    background-color: #B59571;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.zadatVopros {
+    width: 120px;
+    height: 35px;
+    padding: 3px 0px 5px 0px;
+    border: 1px solid white;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.footer {
+    background-color: #333333;
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    place-items: center;
+}
+
+.footer img {
+    width: 70px;
+    height: 40px;
+}
+
+.divbutton {
+    border: 2px dashed orange;
+    height: 10vh;
+    width: 400px;
+    padding: 0px 0px 0px 10px;
+    border-radius: 5px;
+    place-items: center;
+    justify-items: center;
+}
+
+.inputs {
+    width: 350px;
+    height: 30vh;
+    color: white;
+    background-color: #333333;
+    margin-left: 50px;
+}
+
+.inputs input {
+    border: 1px solid white;
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 10px;
+    color: white;
+}
+
+@media (max-width: 640px) {
+    body {
+        overflow: hidden;
+    }
+}
